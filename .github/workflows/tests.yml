@@ -27,6 +27,7 @@ jobs:
         php-version:
           - "8.4"
           - "8.5"
+          - "8.6"
     runs-on: "ubuntu-latest"
     steps:
       - name: "Set up PHP"
@@ -54,6 +55,7 @@ jobs:
         php-version:
           - "8.4"
           - "8.5"
+          - "8.6"
     runs-on: "ubuntu-latest"
     steps:
       - name: "Set up PHP"
