@@ -1,3 +1,9 @@
+# [1.2.0-develop.31](https://github.com/lostfocus/geovault/compare/v1.2.0-develop.30...v1.2.0-develop.31) (2026-12-28)
+
+### Bug Fixes
+
+* Dependency Updates ([8f787ec](https://github.com/lostfocus/geovault/commit/8f787eccb5e5b1904b0d1826a789ccdfadbff9e6))
+
 # [1.2.0-develop.30](https://github.com/lostfocus/geovault/compare/v1.2.0-develop.29...v1.2.0-develop.30) (2026-11-14)
 
 
